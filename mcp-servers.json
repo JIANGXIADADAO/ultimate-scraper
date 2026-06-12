@@ -1,0 +1,36 @@
+{
+  "mcpServers": {
+    "_comment": "复制以下内容到 ~/.claude/settings.json 的顶层（与 enabledPlugins 同级）",
+
+    "one-search": {
+      "command": "npx",
+      "args": ["-y", "one-search-mcp"],
+      "_描述": "DuckDuckGo 免费搜索 — 无需 API Key，无限使用"
+    },
+
+    "crw": {
+      "command": "npx",
+      "args": ["-y", "crw-mcp"],
+      "_描述": "fastCRW 超轻量爬虫 — Firecrawl 兼容 API，单二进制 ~50MB 内存"
+    }
+  },
+
+  "_可选增强（需免费注册 API Key）": {
+    "tavily": {
+      "command": "npx",
+      "args": ["-y", "tavily-mcp"],
+      "env": {
+        "TAVILY_API_KEY": "你的 Key（https://app.tavily.com 注册，每月1000次免费）"
+      },
+      "_描述": "Tavily AI 优化搜索 — 比 DDG 更适合技术内容"
+    },
+    "brave-search": {
+      "command": "npx",
+      "args": ["-y", "@anthropic-ai/brave-search-mcp"],
+      "env": {
+        "BRAVE_API_KEY": "你的 Key（https://brave.com/search/api/ 注册，每月2000次免费）"
+      },
+      "_描述": "Brave 隐私搜索 — 无追踪，独立索引"
+    }
+  }
+}
